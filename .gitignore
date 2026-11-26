@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+
+# Training / data artifacts
+dataset/
+datasets/
+outputs/
+runs/
+wandb/
+logs/
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.npy
+*.mp4
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Secrets
+.env
+*.pem
+*.key
+credentials*

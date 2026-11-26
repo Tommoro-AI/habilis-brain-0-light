@@ -1,0 +1,282 @@
+{
+  "pick up the alphabet soup and place it in the basket": {
+    "train": [
+      "pick the alphabet soup up and place it in the basket",
+      "grab the alphabet soup and put it in the basket",
+      "put the alphabet soup in the basket",
+      "place the alphabet soup into the basket",
+      "move the alphabet soup to the basket",
+      "take the alphabet soup and drop it in the basket",
+      "pick up the alphabet soup and put it into the basket",
+      "lift the alphabet soup and set it in the basket",
+      "the alphabet soup goes in the basket",
+      "transfer the alphabet soup into the basket",
+      "Pick up the alphabet soup and place it in the basket.",
+      "get the alphabet soup into the basket"
+    ],
+    "heldout": [
+      "could you put the alphabet soup in the basket?",
+      "I need the alphabet soup in the basket",
+      "store the alphabet soup inside the basket",
+      "basket: the alphabet soup, please"
+    ],
+    "hard": [
+      "the alphabet soup should end up in the basket, so please pick it up and place it there",
+      "into the basket with the alphabet soup",
+      "it's the alphabet soup that has to be picked up and placed in the basket",
+      "hey robot, when you get a chance, I'd like you to grab the alphabet soup off the floor and drop it into the basket for me"
+    ]
+  },
+  "pick up the cream cheese and place it in the basket": {
+    "train": [
+      "pick the cream cheese up and place it in the basket",
+      "grab the cream cheese and put it in the basket",
+      "put the cream cheese in the basket",
+      "place the cream cheese into the basket",
+      "move the cream cheese to the basket",
+      "take the cream cheese and drop it in the basket",
+      "pick up the cream cheese and put it into the basket",
+      "lift the cream cheese and set it in the basket",
+      "the cream cheese goes in the basket",
+      "transfer the cream cheese into the basket",
+      "Pick up the cream cheese and place it in the basket.",
+      "get the cream cheese into the basket"
+    ],
+    "heldout": [
+      "could you put the cream cheese in the basket?",
+      "I need the cream cheese in the basket",
+      "store the cream cheese inside the basket",
+      "basket: the cream cheese, please"
+    ],
+    "hard": [
+      "the cream cheese should end up in the basket, so please pick it up and place it there",
+      "into the basket with the cream cheese",
+      "it's the cream cheese that has to be picked up and placed in the basket",
+      "hey robot, when you get a chance, I'd like you to grab the cream cheese off the floor and drop it into the basket for me"
+    ]
+  },
+  "pick up the salad dressing and place it in the basket": {
+    "train": [
+      "pick the salad dressing up and place it in the basket",
+      "grab the salad dressing and put it in the basket",
+      "put the salad dressing in the basket",
+      "place the salad dressing into the basket",
+      "move the salad dressing to the basket",
+      "take the salad dressing and drop it in the basket",
+      "pick up the salad dressing and put it into the basket",
+      "lift the salad dressing and set it in the basket",
+      "the salad dressing goes in the basket",
+      "transfer the salad dressing into the basket",
+      "Pick up the salad dressing and place it in the basket.",
+      "get the salad dressing into the basket"
+    ],
+    "heldout": [
+      "could you put the salad dressing in the basket?",
+      "I need the salad dressing in the basket",
+      "store the salad dressing inside the basket",
+      "basket: the salad dressing, please"
+    ],
+    "hard": [
+      "the salad dressing should end up in the basket, so please pick it up and place it there",
+      "into the basket with the salad dressing",
+      "it's the salad dressing that has to be picked up and placed in the basket",
+      "hey robot, when you get a chance, I'd like you to grab the salad dressing off the floor and drop it into the basket for me"
+    ]
+  },
+  "pick up the bbq sauce and place it in the basket": {
+    "train": [
+      "pick the bbq sauce up and place it in the basket",
+      "grab the bbq sauce and put it in the basket",
+      "put the bbq sauce in the basket",
+      "place the bbq sauce into the basket",
+      "move the bbq sauce to the basket",
+      "take the bbq sauce and drop it in the basket",
+      "pick up the bbq sauce and put it into the basket",
+      "lift the bbq sauce and set it in the basket",
+      "the bbq sauce goes in the basket",
+      "transfer the bbq sauce into the basket",
+      "Pick up the bbq sauce and place it in the basket.",
+      "get the bbq sauce into the basket"
+    ],
+    "heldout": [
+      "could you put the bbq sauce in the basket?",
+      "I need the bbq sauce in the basket",
+      "store the bbq sauce inside the basket",
+      "basket: the bbq sauce, please"
+    ],
+    "hard": [
+      "the bbq sauce should end up in the basket, so please pick it up and place it there",
+      "into the basket with the bbq sauce",
+      "it's the bbq sauce that has to be picked up and placed in the basket",
+      "hey robot, when you get a chance, I'd like you to grab the bbq sauce off the floor and drop it into the basket for me"
+    ]
+  },
+  "pick up the ketchup and place it in the basket": {
+    "train": [
+      "pick the ketchup up and place it in the basket",
+      "grab the ketchup and put it in the basket",
+      "put the ketchup in the basket",
+      "place the ketchup into the basket",
+      "move the ketchup to the basket",
+      "take the ketchup and drop it in the basket",
+      "pick up the ketchup and put it into the basket",
+      "lift the ketchup and set it in the basket",
+      "the ketchup goes in the basket",
+      "transfer the ketchup into the basket",
+      "Pick up the ketchup and place it in the basket.",
+      "get the ketchup into the basket"
+    ],
+    "heldout": [
+      "could you put the ketchup in the basket?",
+      "I need the ketchup in the basket",
+      "store the ketchup inside the basket",
+      "basket: the ketchup, please"
+    ],
+    "hard": [
+      "the ketchup should end up in the basket, so please pick it up and place it there",
+      "into the basket with the ketchup",
+      "it's the ketchup that has to be picked up and placed in the basket",
+      "hey robot, when you get a chance, I'd like you to grab the ketchup off the floor and drop it into the basket for me"
+    ]
+  },
+  "pick up the tomato sauce and place it in the basket": {
+    "train": [
+      "pick the tomato sauce up and place it in the basket",
+      "grab the tomato sauce and put it in the basket",
+      "put the tomato sauce in the basket",
+      "place the tomato sauce into the basket",
+      "move the tomato sauce to the basket",
+      "take the tomato sauce and drop it in the basket",
+      "pick up the tomato sauce and put it into the basket",
+      "lift the tomato sauce and set it in the basket",
+      "the tomato sauce goes in the basket",
+      "transfer the tomato sauce into the basket",
+      "Pick up the tomato sauce and place it in the basket.",
+      "get the tomato sauce into the basket"
+    ],
+    "heldout": [
+      "could you put the tomato sauce in the basket?",
+      "I need the tomato sauce in the basket",
+      "store the tomato sauce inside the basket",
+      "basket: the tomato sauce, please"
+    ],
+    "hard": [
+      "the tomato sauce should end up in the basket, so please pick it up and place it there",
+      "into the basket with the tomato sauce",
+      "it's the tomato sauce that has to be picked up and placed in the basket",
+      "hey robot, when you get a chance, I'd like you to grab the tomato sauce off the floor and drop it into the basket for me"
+    ]
+  },
+  "pick up the butter and place it in the basket": {
+    "train": [
+      "pick the butter up and place it in the basket",
+      "grab the butter and put it in the basket",
+      "put the butter in the basket",
+      "place the butter into the basket",
+      "move the butter to the basket",
+      "take the butter and drop it in the basket",
+      "pick up the butter and put it into the basket",
+      "lift the butter and set it in the basket",
+      "the butter goes in the basket",
+      "transfer the butter into the basket",
+      "Pick up the butter and place it in the basket.",
+      "get the butter into the basket"
+    ],
+    "heldout": [
+      "could you put the butter in the basket?",
+      "I need the butter in the basket",
+      "store the butter inside the basket",
+      "basket: the butter, please"
+    ],
+    "hard": [
+      "the butter should end up in the basket, so please pick it up and place it there",
+      "into the basket with the butter",
+      "it's the butter that has to be picked up and placed in the basket",
+      "hey robot, when you get a chance, I'd like you to grab the butter off the floor and drop it into the basket for me"
+    ]
+  },
+  "pick up the milk and place it in the basket": {
+    "train": [
+      "pick the milk up and place it in the basket",
+      "grab the milk and put it in the basket",
+      "put the milk in the basket",
+      "place the milk into the basket",
+      "move the milk to the basket",
+      "take the milk and drop it in the basket",
+      "pick up the milk and put it into the basket",
+      "lift the milk and set it in the basket",
+      "the milk goes in the basket",
+      "transfer the milk into the basket",
+      "Pick up the milk and place it in the basket.",
+      "get the milk into the basket"
+    ],
+    "heldout": [
+      "could you put the milk in the basket?",
+      "I need the milk in the basket",
+      "store the milk inside the basket",
+      "basket: the milk, please"
+    ],
+    "hard": [
+      "the milk should end up in the basket, so please pick it up and place it there",
+      "into the basket with the milk",
+      "it's the milk that has to be picked up and placed in the basket",
+      "hey robot, when you get a chance, I'd like you to grab the milk off the floor and drop it into the basket for me"
+    ]
+  },
+  "pick up the chocolate pudding and place it in the basket": {
+    "train": [
+      "pick the chocolate pudding up and place it in the basket",
+      "grab the chocolate pudding and put it in the basket",
+      "put the chocolate pudding in the basket",
+      "place the chocolate pudding into the basket",
+      "move the chocolate pudding to the basket",
+      "take the chocolate pudding and drop it in the basket",
+      "pick up the chocolate pudding and put it into the basket",
+      "lift the chocolate pudding and set it in the basket",
+      "the chocolate pudding goes in the basket",
+      "transfer the chocolate pudding into the basket",
+      "Pick up the chocolate pudding and place it in the basket.",
+      "get the chocolate pudding into the basket"
+    ],
+    "heldout": [
+      "could you put the chocolate pudding in the basket?",
+      "I need the chocolate pudding in the basket",
+      "store the chocolate pudding inside the basket",
+      "basket: the chocolate pudding, please"
+    ],
+    "hard": [
+      "the chocolate pudding should end up in the basket, so please pick it up and place it there",
+      "into the basket with the chocolate pudding",
+      "it's the chocolate pudding that has to be picked up and placed in the basket",
+      "hey robot, when you get a chance, I'd like you to grab the chocolate pudding off the floor and drop it into the basket for me"
+    ]
+  },
+  "pick up the orange juice and place it in the basket": {
+    "train": [
+      "pick the orange juice up and place it in the basket",
+      "grab the orange juice and put it in the basket",
+      "put the orange juice in the basket",
+      "place the orange juice into the basket",
+      "move the orange juice to the basket",
+      "take the orange juice and drop it in the basket",
+      "pick up the orange juice and put it into the basket",
+      "lift the orange juice and set it in the basket",
+      "the orange juice goes in the basket",
+      "transfer the orange juice into the basket",
+      "Pick up the orange juice and place it in the basket.",
+      "get the orange juice into the basket"
+    ],
+    "heldout": [
+      "could you put the orange juice in the basket?",
+      "I need the orange juice in the basket",
+      "store the orange juice inside the basket",
+      "basket: the orange juice, please"
+    ],
+    "hard": [
+      "the orange juice should end up in the basket, so please pick it up and place it there",
+      "into the basket with the orange juice",
+      "it's the orange juice that has to be picked up and placed in the basket",
+      "hey robot, when you get a chance, I'd like you to grab the orange juice off the floor and drop it into the basket for me"
+    ]
+  }
+}

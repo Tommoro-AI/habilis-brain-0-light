@@ -1,0 +1,222 @@
+{
+  "put both the alphabet soup and the tomato sauce in the basket": {
+    "train": [
+      "place both the alphabet soup and the tomato sauce in the basket",
+      "put the alphabet soup and the tomato sauce into the basket",
+      "move the alphabet soup and the tomato sauce to the basket",
+      "Put both the alphabet soup and the tomato sauce in the basket.",
+      "put the alphabet soup in the basket, then the tomato sauce",
+      "pick up the alphabet soup and the tomato sauce and put them in the basket",
+      "the alphabet soup and the tomato sauce go in the basket",
+      "load the alphabet soup and the tomato sauce into the basket",
+      "put the tomato sauce and the alphabet soup in the basket",
+      "place the alphabet soup and tomato sauce inside the basket",
+      "get both the alphabet soup and the tomato sauce into the basket",
+      "drop the alphabet soup and the tomato sauce in the basket"
+    ],
+    "heldout": [
+      "could you put the alphabet soup and the tomato sauce in the basket?",
+      "I need both the alphabet soup and the tomato sauce in the basket",
+      "stash the alphabet soup and the tomato sauce in the basket",
+      "basket: alphabet soup and tomato sauce"
+    ]
+  },
+  "put both the cream cheese box and the butter in the basket": {
+    "train": [
+      "place both the cream cheese box and the butter in the basket",
+      "put the cream cheese box and the butter into the basket",
+      "move the cream cheese box and the butter to the basket",
+      "Put both the cream cheese box and the butter in the basket.",
+      "put the cream cheese box in the basket, then the butter",
+      "pick up the cream cheese box and the butter and put them in the basket",
+      "the cream cheese box and the butter go in the basket",
+      "load the cream cheese box and the butter into the basket",
+      "put the butter and the cream cheese box in the basket",
+      "place the cream cheese box and butter inside the basket",
+      "get both the cream cheese box and the butter into the basket",
+      "drop the cream cheese box and the butter in the basket"
+    ],
+    "heldout": [
+      "could you put the cream cheese box and the butter in the basket?",
+      "I need both the cream cheese and the butter in the basket",
+      "stash the cream cheese box and the butter in the basket",
+      "basket: cream cheese box and butter"
+    ]
+  },
+  "turn on the stove and put the moka pot on it": {
+    "train": [
+      "switch on the stove and put the moka pot on it",
+      "turn the stove on and place the moka pot on it",
+      "turn on the stove, then put the moka pot on it",
+      "Turn on the stove and put the moka pot on it.",
+      "turn on the stove and set the moka pot on top",
+      "start the stove and put the moka pot on it",
+      "turn on the stove and move the moka pot onto it",
+      "power on the stove and place the moka pot on it",
+      "turn on the stove and then set the moka pot on the stove",
+      "switch the stove on and put the moka pot on the stove",
+      "turn the stove on, then place the moka pot on it",
+      "put the moka pot on the stove after turning it on"
+    ],
+    "heldout": [
+      "could you turn on the stove and put the moka pot on it?",
+      "I want the stove on with the moka pot on top",
+      "light the stove and set the moka pot on it",
+      "turn on the burner and put the moka pot on it"
+    ]
+  },
+  "put the black bowl in the bottom drawer of the cabinet and close it": {
+    "train": [
+      "place the black bowl in the bottom drawer of the cabinet and close it",
+      "put the black bowl into the bottom drawer and close the drawer",
+      "put the black bowl in the cabinet's bottom drawer and shut it",
+      "Put the black bowl in the bottom drawer of the cabinet and close it.",
+      "move the black bowl into the bottom drawer of the cabinet, then close it",
+      "put the black bowl inside the bottom drawer of the cabinet and close the drawer",
+      "store the black bowl in the bottom drawer of the cabinet and close it",
+      "place the black bowl in the cabinet bottom drawer and push it closed",
+      "put the black bowl in the bottom cabinet drawer, then close it",
+      "put away the black bowl in the bottom drawer and close it",
+      "drop the black bowl in the bottom drawer of the cabinet and close it",
+      "get the black bowl into the bottom drawer of the cabinet and close it"
+    ],
+    "heldout": [
+      "could you put the black bowl in the bottom drawer and close it?",
+      "I need the black bowl stowed in the bottom drawer, drawer closed",
+      "tuck the black bowl into the lowest drawer of the cabinet and close it",
+      "bottom drawer: put the black bowl in, then close"
+    ]
+  },
+  "put the white mug on the left plate and put the yellow and white mug on the right plate": {
+    "train": [
+      "place the white mug on the left plate and the yellow and white mug on the right plate",
+      "put the white mug on the left plate, then put the yellow and white mug on the right plate",
+      "set the white mug on the left plate and the yellow and white mug on the right plate",
+      "Put the white mug on the left plate and put the yellow and white mug on the right plate.",
+      "move the white mug to the left plate and the yellow and white mug to the right plate",
+      "put the white mug onto the left plate and the yellow and white mug onto the right plate",
+      "the white mug goes on the left plate and the yellow and white mug on the right plate",
+      "place the white mug on the left plate, and the yellow and white mug on the right one",
+      "put the yellow and white mug on the right plate and the white mug on the left plate",
+      "white mug on the left plate, yellow and white mug on the right plate",
+      "put the white mug on the plate on the left and the yellow and white mug on the plate on the right",
+      "transfer the white mug to the left plate and the yellow and white mug to the right plate"
+    ],
+    "heldout": [
+      "could you put the white mug on the left plate and the yellow and white mug on the right plate?",
+      "I need the white mug on the left plate and the yellow-and-white mug on the right plate",
+      "rest the white mug on the left plate and the yellow and white mug on the right plate",
+      "left plate gets the white mug, right plate gets the yellow and white mug"
+    ]
+  },
+  "pick up the book and place it in the back compartment of the caddy": {
+    "train": [
+      "pick up the book and put it in the back compartment of the caddy",
+      "take the book and place it in the caddy's back compartment",
+      "put the book in the back compartment of the caddy",
+      "Pick up the book and place it in the back compartment of the caddy.",
+      "move the book into the back compartment of the caddy",
+      "grab the book and put it into the back compartment of the caddy",
+      "place the book in the rear compartment of the caddy",
+      "lift the book and set it in the back compartment of the caddy",
+      "the book goes in the back compartment of the caddy",
+      "insert the book into the back compartment of the caddy",
+      "transfer the book to the back compartment of the caddy",
+      "get the book into the caddy's back compartment"
+    ],
+    "heldout": [
+      "could you put the book in the back compartment of the caddy?",
+      "I need the book in the back section of the caddy",
+      "slot the book into the caddy's back compartment",
+      "caddy back compartment: the book"
+    ]
+  },
+  "put the white mug on the plate and put the chocolate pudding to the right of the plate": {
+    "train": [
+      "place the white mug on the plate and put the chocolate pudding to the right of the plate",
+      "put the white mug on the plate, then put the chocolate pudding right of the plate",
+      "set the white mug on the plate and the chocolate pudding to the right of the plate",
+      "Put the white mug on the plate and put the chocolate pudding to the right of the plate.",
+      "move the white mug onto the plate and the chocolate pudding to the plate's right",
+      "put the white mug onto the plate and place the chocolate pudding to the right of it",
+      "the white mug goes on the plate and the chocolate pudding to the right of the plate",
+      "put the chocolate pudding to the right of the plate and the white mug on the plate",
+      "place the white mug on the plate, and the chocolate pudding on the right side of the plate",
+      "white mug on the plate, chocolate pudding to the right of the plate",
+      "put the white mug on the plate and set the chocolate pudding just right of the plate",
+      "transfer the white mug to the plate and the chocolate pudding to the right of the plate"
+    ],
+    "heldout": [
+      "could you put the white mug on the plate and the chocolate pudding to its right?",
+      "I need the white mug on the plate and the chocolate pudding on the right side of it",
+      "rest the white mug on the plate and leave the chocolate pudding right of the plate",
+      "mug on the plate, pudding to the right of the plate"
+    ]
+  },
+  "put both the alphabet soup and the cream cheese box in the basket": {
+    "train": [
+      "place both the alphabet soup and the cream cheese box in the basket",
+      "put the alphabet soup and the cream cheese box into the basket",
+      "move the alphabet soup and the cream cheese box to the basket",
+      "Put both the alphabet soup and the cream cheese box in the basket.",
+      "put the alphabet soup in the basket, then the cream cheese box",
+      "pick up the alphabet soup and the cream cheese box and put them in the basket",
+      "the alphabet soup and the cream cheese box go in the basket",
+      "load the alphabet soup and the cream cheese box into the basket",
+      "put the cream cheese box and the alphabet soup in the basket",
+      "place the alphabet soup and cream cheese box inside the basket",
+      "get both the alphabet soup and the cream cheese box into the basket",
+      "drop the alphabet soup and the cream cheese box in the basket"
+    ],
+    "heldout": [
+      "could you put the alphabet soup and the cream cheese box in the basket?",
+      "I need both the alphabet soup and the cream cheese in the basket",
+      "stash the alphabet soup and the cream cheese box in the basket",
+      "basket: alphabet soup and cream cheese box"
+    ]
+  },
+  "put both moka pots on the stove": {
+    "train": [
+      "place both moka pots on the stove",
+      "put the two moka pots on the stove",
+      "move both moka pots onto the stove",
+      "Put both moka pots on the stove.",
+      "put both of the moka pots on the stove",
+      "set both moka pots on the stove",
+      "put one moka pot on the stove and then the other",
+      "the two moka pots go on the stove",
+      "place the two moka pots onto the stove",
+      "get both moka pots onto the stove",
+      "transfer both moka pots to the stove",
+      "put each moka pot on the stove"
+    ],
+    "heldout": [
+      "could you put both moka pots on the stove?",
+      "I need both moka pots on the stove",
+      "set the pair of moka pots on the stove",
+      "stove: both moka pots"
+    ]
+  },
+  "put the yellow and white mug in the microwave and close it": {
+    "train": [
+      "place the yellow and white mug in the microwave and close it",
+      "put the yellow and white mug into the microwave and close the door",
+      "put the yellow and white mug in the microwave, then close it",
+      "Put the yellow and white mug in the microwave and close it.",
+      "move the yellow and white mug into the microwave and shut it",
+      "put the yellow and white mug inside the microwave and close the microwave",
+      "place the yellow and white mug in the microwave and shut the door",
+      "put the yellow and white mug in the microwave and then close the microwave",
+      "the yellow and white mug goes in the microwave, then close it",
+      "load the yellow and white mug into the microwave and close it",
+      "get the yellow and white mug into the microwave and close it",
+      "transfer the yellow and white mug to the microwave and close it"
+    ],
+    "heldout": [
+      "could you put the yellow and white mug in the microwave and close it?",
+      "I need the yellow-and-white mug in the microwave with the door closed",
+      "stick the yellow and white mug in the microwave and shut it",
+      "microwave: yellow and white mug in, door closed"
+    ]
+  }
+}

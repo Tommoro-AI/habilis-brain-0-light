@@ -1,0 +1,282 @@
+{
+  "open the middle drawer of the cabinet": {
+    "train": [
+      "open the cabinet's middle drawer",
+      "pull open the middle drawer of the cabinet",
+      "open the middle drawer",
+      "slide the middle cabinet drawer open",
+      "pull out the middle drawer",
+      "open up the middle drawer of the cabinet",
+      "Open the middle drawer of the cabinet.",
+      "get the middle drawer of the cabinet open",
+      "middle drawer of the cabinet: open it",
+      "open the drawer in the middle of the cabinet",
+      "pull the cabinet's middle drawer open",
+      "open the cabinet middle drawer"
+    ],
+    "heldout": [
+      "could you open the middle drawer?",
+      "I want the middle drawer of the cabinet open",
+      "yank the middle drawer open",
+      "open the center drawer of the cabinet"
+    ],
+    "hard": [
+      "the cabinet's middle drawer needs to be opened",
+      "of the three cabinet drawers, open the one in the middle",
+      "drawer, middle one, cabinet: pull it open",
+      "hey robot, when you get a chance, please go over to the cabinet and open its middle drawer for me"
+    ]
+  },
+  "put the bowl on the stove": {
+    "train": [
+      "place the bowl on the stove",
+      "set the bowl on the stove",
+      "move the bowl onto the stove",
+      "put the bowl onto the stove",
+      "Put the bowl on the stove.",
+      "take the bowl and put it on the stove",
+      "the bowl goes on the stove",
+      "lift the bowl and place it on the stove",
+      "transfer the bowl to the stove",
+      "pick up the bowl and set it on the stove",
+      "bowl on the stove",
+      "get the bowl onto the stove"
+    ],
+    "heldout": [
+      "could you put the bowl on the stove?",
+      "I need the bowl on the stove",
+      "rest the bowl on the stove",
+      "stove: the bowl, please"
+    ],
+    "hard": [
+      "the stove is where the bowl should be put",
+      "onto the stove with the bowl",
+      "it's the bowl that has to go on the stove",
+      "hey robot, when you get a chance, please take the bowl and put it on top of the stove for me"
+    ]
+  },
+  "put the wine bottle on top of the cabinet": {
+    "train": [
+      "place the wine bottle on top of the cabinet",
+      "set the wine bottle on the cabinet top",
+      "move the wine bottle onto the cabinet",
+      "put the wine bottle onto the top of the cabinet",
+      "Put the wine bottle on top of the cabinet.",
+      "pick up the wine bottle and put it on the cabinet",
+      "the wine bottle goes on top of the cabinet",
+      "lift the wine bottle onto the cabinet",
+      "transfer the wine bottle to the top of the cabinet",
+      "take the wine bottle and set it on top of the cabinet",
+      "wine bottle on top of the cabinet",
+      "get the wine bottle on top of the cabinet"
+    ],
+    "heldout": [
+      "could you put the wine bottle on the cabinet?",
+      "I need the wine bottle on top of the cabinet",
+      "stand the wine bottle on the cabinet",
+      "cabinet top: the wine bottle, please"
+    ],
+    "hard": [
+      "the wine bottle should be put on top of the cabinet",
+      "onto the top of the cabinet with the wine bottle",
+      "it's the wine bottle that has to go on top of the cabinet",
+      "hey robot, when you get a chance, please pick up the wine bottle and leave it on top of the cabinet for me"
+    ]
+  },
+  "open the top drawer and put the bowl inside": {
+    "train": [
+      "open the top drawer and place the bowl inside",
+      "pull open the top drawer and put the bowl in it",
+      "open the top drawer, then put the bowl inside",
+      "open the upper drawer and put the bowl in",
+      "Open the top drawer and put the bowl inside.",
+      "open the top drawer and set the bowl inside it",
+      "open the top drawer and move the bowl into it",
+      "put the bowl inside the top drawer after opening it",
+      "open the top drawer and drop the bowl in",
+      "slide the top drawer open and put the bowl inside",
+      "open the top drawer and store the bowl inside",
+      "get the top drawer open and put the bowl in it"
+    ],
+    "heldout": [
+      "could you open the top drawer and put the bowl in?",
+      "I want the bowl inside the top drawer, open it first",
+      "open the highest drawer and place the bowl in it",
+      "top drawer: open it, bowl inside"
+    ],
+    "hard": [
+      "the top drawer should be opened and the bowl put inside it",
+      "the bowl goes inside the top drawer once you've opened it",
+      "first open the top drawer, then the bowl goes in",
+      "hey robot, when you get a chance, please open the top drawer of the cabinet and put the bowl inside it for me"
+    ]
+  },
+  "put the bowl on top of the cabinet": {
+    "train": [
+      "place the bowl on top of the cabinet",
+      "set the bowl on the cabinet top",
+      "move the bowl onto the cabinet",
+      "put the bowl onto the top of the cabinet",
+      "Put the bowl on top of the cabinet.",
+      "pick up the bowl and put it on the cabinet",
+      "the bowl goes on top of the cabinet",
+      "lift the bowl onto the cabinet",
+      "transfer the bowl to the top of the cabinet",
+      "take the bowl and set it on top of the cabinet",
+      "bowl on top of the cabinet",
+      "get the bowl on top of the cabinet"
+    ],
+    "heldout": [
+      "could you put the bowl on the cabinet?",
+      "I need the bowl on top of the cabinet",
+      "rest the bowl on the cabinet",
+      "cabinet top: the bowl, please"
+    ],
+    "hard": [
+      "the bowl should be put on top of the cabinet",
+      "onto the top of the cabinet with the bowl",
+      "it's the bowl that has to go on top of the cabinet",
+      "hey robot, when you get a chance, please pick up the bowl and leave it on top of the cabinet for me"
+    ]
+  },
+  "push the plate to the front of the stove": {
+    "train": [
+      "push the plate in front of the stove",
+      "slide the plate to the front of the stove",
+      "move the plate to the front of the stove",
+      "push the plate toward the front of the stove",
+      "Push the plate to the front of the stove.",
+      "shove the plate to the front of the stove",
+      "push the plate so it is in front of the stove",
+      "nudge the plate to the front of the stove",
+      "slide the plate in front of the stove",
+      "push the plate over to the front of the stove",
+      "plate to the front of the stove",
+      "get the plate to the front of the stove by pushing it"
+    ],
+    "heldout": [
+      "could you push the plate in front of the stove?",
+      "I need the plate pushed to the front of the stove",
+      "drag the plate to the front of the stove",
+      "front of the stove: push the plate there"
+    ],
+    "hard": [
+      "the plate should be pushed to the front of the stove",
+      "to the front of the stove, push the plate",
+      "it's the plate that has to be pushed in front of the stove",
+      "hey robot, when you get a chance, please slide the plate over so it sits in front of the stove for me"
+    ]
+  },
+  "put the cream cheese in the bowl": {
+    "train": [
+      "place the cream cheese in the bowl",
+      "put the cream cheese into the bowl",
+      "move the cream cheese into the bowl",
+      "drop the cream cheese in the bowl",
+      "Put the cream cheese in the bowl.",
+      "pick up the cream cheese and put it in the bowl",
+      "the cream cheese goes in the bowl",
+      "lift the cream cheese into the bowl",
+      "transfer the cream cheese to the bowl",
+      "take the cream cheese and set it in the bowl",
+      "cream cheese in the bowl",
+      "get the cream cheese into the bowl"
+    ],
+    "heldout": [
+      "could you put the cream cheese in the bowl?",
+      "I need the cream cheese in the bowl",
+      "store the cream cheese inside the bowl",
+      "bowl: the cream cheese, please"
+    ],
+    "hard": [
+      "the cream cheese should be put in the bowl",
+      "into the bowl with the cream cheese",
+      "it's the cream cheese that has to go in the bowl",
+      "hey robot, when you get a chance, please pick up the cream cheese and drop it into the bowl for me"
+    ]
+  },
+  "turn on the stove": {
+    "train": [
+      "switch on the stove",
+      "turn the stove on",
+      "start the stove",
+      "Turn on the stove.",
+      "power on the stove",
+      "turn on the burner",
+      "switch the stove on",
+      "get the stove turned on",
+      "ignite the stove",
+      "turn the stove knob on",
+      "fire up the stove",
+      "stove on"
+    ],
+    "heldout": [
+      "could you turn on the stove?",
+      "I need the stove on",
+      "activate the stove",
+      "light the stove"
+    ],
+    "hard": [
+      "the stove needs to be turned on",
+      "on with the stove",
+      "it's the stove that has to be switched on",
+      "hey robot, when you get a chance, please go to the stove and turn its knob so it is on for me"
+    ]
+  },
+  "put the bowl on the plate": {
+    "train": [
+      "place the bowl on the plate",
+      "set the bowl on the plate",
+      "move the bowl onto the plate",
+      "put the bowl onto the plate",
+      "Put the bowl on the plate.",
+      "pick up the bowl and put it on the plate",
+      "the bowl goes on the plate",
+      "lift the bowl onto the plate",
+      "transfer the bowl to the plate",
+      "take the bowl and set it on the plate",
+      "bowl on the plate",
+      "get the bowl onto the plate"
+    ],
+    "heldout": [
+      "could you put the bowl on the plate?",
+      "I need the bowl on the plate",
+      "rest the bowl on the plate",
+      "plate: the bowl, please"
+    ],
+    "hard": [
+      "the bowl should be put on the plate",
+      "onto the plate with the bowl",
+      "it's the bowl that has to go on the plate",
+      "hey robot, when you get a chance, please pick up the bowl and set it down on the plate for me"
+    ]
+  },
+  "put the wine bottle on the rack": {
+    "train": [
+      "place the wine bottle on the rack",
+      "set the wine bottle on the rack",
+      "move the wine bottle onto the rack",
+      "put the wine bottle onto the rack",
+      "Put the wine bottle on the rack.",
+      "pick up the wine bottle and put it on the rack",
+      "the wine bottle goes on the rack",
+      "lift the wine bottle onto the rack",
+      "transfer the wine bottle to the rack",
+      "take the wine bottle and set it on the rack",
+      "wine bottle on the rack",
+      "get the wine bottle onto the rack"
+    ],
+    "heldout": [
+      "could you put the wine bottle on the rack?",
+      "I need the wine bottle on the rack",
+      "stand the wine bottle in the rack",
+      "rack: the wine bottle, please"
+    ],
+    "hard": [
+      "the wine bottle should be put on the rack",
+      "onto the rack with the wine bottle",
+      "it's the wine bottle that has to go on the rack",
+      "hey robot, when you get a chance, please pick up the wine bottle and place it on the wine rack for me"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+Habilis Brain 0 Light
+Copyright 2026 TommoroRobotics
+
+This product includes software developed by the HuggingFace LeRobot project
+(https://github.com/huggingface/lerobot), licensed under the Apache License 2.0.
+`hsg/pretrained.py` and `hsg/utils.py` are adapted from LeRobot and keep their
+original copyright headers.
+
+Checkpoints produced by this code contain the DINOv3 backbone weights. Anyone who
+distributes such a checkpoint redistributes DINOv3 Materials and must do so under the
+DINOv3 License, including a copy of that license.
+
+Third-party models and benchmarks used at runtime are NOT redistributed with this
+repository and are subject to their own licenses:
+
+- DINOv3 (facebook/dinov3-*)            DINOv3 License, (c) Meta Platforms, Inc.
+                                        https://ai.meta.com/resources/models-and-libraries/dinov3-license/
+                                        Downloaded from the Hugging Face Hub at run time.
+- Granite Embedding (ibm-granite/*)     Apache License 2.0
+- SAM 2.1 (facebook/sam2.1-*)           Apache License 2.0 (heatmap generation script only)
+- LIBERO                                MIT License (evaluation script only)

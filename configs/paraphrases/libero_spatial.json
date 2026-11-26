@@ -1,0 +1,222 @@
+{
+  "pick up the black bowl next to the cookie box and place it on the plate": {
+    "train": [
+      "pick up the black bowl next to the cookie box and put it on the plate",
+      "take the black bowl next to the cookie box and place it on the plate",
+      "grab the black bowl next to the cookie box and set it on the plate",
+      "move the black bowl next to the cookie box onto the plate",
+      "Pick up the black bowl next to the cookie box and place it on the plate.",
+      "lift the black bowl next to the cookie box and put it on the plate",
+      "put the black bowl next to the cookie box on the plate",
+      "pick the black bowl next to the cookie box up and place it on the plate",
+      "transfer the black bowl next to the cookie box to the plate",
+      "place the black bowl that is next to the cookie box on the plate",
+      "the black bowl next to the cookie box goes on the plate",
+      "get the black bowl next to the cookie box and put it onto the plate"
+    ],
+    "heldout": [
+      "could you put the black bowl next to the cookie box on the plate?",
+      "I need the black bowl next to the cookie box placed on the plate",
+      "set the bowl beside the cookie box down on the plate",
+      "bring the black bowl next to the cookie box over to the plate"
+    ]
+  },
+  "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate": {
+    "train": [
+      "pick up the black bowl in the top drawer of the wooden cabinet and put it on the plate",
+      "take the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+      "grab the black bowl in the top drawer of the wooden cabinet and set it on the plate",
+      "move the black bowl in the top drawer of the wooden cabinet onto the plate",
+      "Pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate.",
+      "lift the black bowl in the top drawer of the wooden cabinet and put it on the plate",
+      "put the black bowl in the top drawer of the wooden cabinet on the plate",
+      "pick the black bowl in the top drawer of the wooden cabinet up and place it on the plate",
+      "transfer the black bowl in the top drawer of the wooden cabinet to the plate",
+      "place the black bowl that is in the top drawer of the wooden cabinet on the plate",
+      "the black bowl in the top drawer of the wooden cabinet goes on the plate",
+      "get the black bowl in the top drawer of the wooden cabinet and put it onto the plate"
+    ],
+    "heldout": [
+      "could you put the black bowl in the top drawer of the wooden cabinet on the plate?",
+      "I need the black bowl in the top drawer of the wooden cabinet placed on the plate",
+      "set the bowl inside the top drawer of the wooden cabinet down on the plate",
+      "bring the black bowl in the top drawer of the wooden cabinet over to the plate"
+    ]
+  },
+  "pick up the black bowl on the ramekin and place it on the plate": {
+    "train": [
+      "pick up the black bowl on the ramekin and put it on the plate",
+      "take the black bowl on the ramekin and place it on the plate",
+      "grab the black bowl on the ramekin and set it on the plate",
+      "move the black bowl on the ramekin onto the plate",
+      "Pick up the black bowl on the ramekin and place it on the plate.",
+      "lift the black bowl on the ramekin and put it on the plate",
+      "put the black bowl on the ramekin on the plate",
+      "pick the black bowl on the ramekin up and place it on the plate",
+      "transfer the black bowl on the ramekin to the plate",
+      "place the black bowl that is on the ramekin on the plate",
+      "the black bowl on the ramekin goes on the plate",
+      "get the black bowl on the ramekin and put it onto the plate"
+    ],
+    "heldout": [
+      "could you put the black bowl on the ramekin on the plate?",
+      "I need the black bowl on the ramekin placed on the plate",
+      "set the bowl sitting on the ramekin down on the plate",
+      "bring the black bowl on the ramekin over to the plate"
+    ]
+  },
+  "pick up the black bowl on the stove and place it on the plate": {
+    "train": [
+      "pick up the black bowl on the stove and put it on the plate",
+      "take the black bowl on the stove and place it on the plate",
+      "grab the black bowl on the stove and set it on the plate",
+      "move the black bowl on the stove onto the plate",
+      "Pick up the black bowl on the stove and place it on the plate.",
+      "lift the black bowl on the stove and put it on the plate",
+      "put the black bowl on the stove on the plate",
+      "pick the black bowl on the stove up and place it on the plate",
+      "transfer the black bowl on the stove to the plate",
+      "place the black bowl that is on the stove on the plate",
+      "the black bowl on the stove goes on the plate",
+      "get the black bowl on the stove and put it onto the plate"
+    ],
+    "heldout": [
+      "could you put the black bowl on the stove on the plate?",
+      "I need the black bowl on the stove placed on the plate",
+      "set the bowl sitting on the stove down on the plate",
+      "bring the black bowl on the stove over to the plate"
+    ]
+  },
+  "pick up the black bowl between the plate and the ramekin and place it on the plate": {
+    "train": [
+      "pick up the black bowl between the plate and the ramekin and put it on the plate",
+      "take the black bowl between the plate and the ramekin and place it on the plate",
+      "grab the black bowl between the plate and the ramekin and set it on the plate",
+      "move the black bowl between the plate and the ramekin onto the plate",
+      "Pick up the black bowl between the plate and the ramekin and place it on the plate.",
+      "lift the black bowl between the plate and the ramekin and put it on the plate",
+      "put the black bowl between the plate and the ramekin on the plate",
+      "pick the black bowl between the plate and the ramekin up and place it on the plate",
+      "transfer the black bowl between the plate and the ramekin to the plate",
+      "place the black bowl that is between the plate and the ramekin on the plate",
+      "the black bowl between the plate and the ramekin goes on the plate",
+      "get the black bowl between the plate and the ramekin and put it onto the plate"
+    ],
+    "heldout": [
+      "could you put the black bowl between the plate and the ramekin on the plate?",
+      "I need the black bowl between the plate and the ramekin placed on the plate",
+      "set the bowl in between the plate and the ramekin down on the plate",
+      "bring the black bowl between the plate and the ramekin over to the plate"
+    ]
+  },
+  "pick up the black bowl on the cookie box and place it on the plate": {
+    "train": [
+      "pick up the black bowl on the cookie box and put it on the plate",
+      "take the black bowl on the cookie box and place it on the plate",
+      "grab the black bowl on the cookie box and set it on the plate",
+      "move the black bowl on the cookie box onto the plate",
+      "Pick up the black bowl on the cookie box and place it on the plate.",
+      "lift the black bowl on the cookie box and put it on the plate",
+      "put the black bowl on the cookie box on the plate",
+      "pick the black bowl on the cookie box up and place it on the plate",
+      "transfer the black bowl on the cookie box to the plate",
+      "place the black bowl that is on the cookie box on the plate",
+      "the black bowl on the cookie box goes on the plate",
+      "get the black bowl on the cookie box and put it onto the plate"
+    ],
+    "heldout": [
+      "could you put the black bowl on the cookie box on the plate?",
+      "I need the black bowl on the cookie box placed on the plate",
+      "set the bowl sitting on top of the cookie box down on the plate",
+      "bring the black bowl on the cookie box over to the plate"
+    ]
+  },
+  "pick up the black bowl next to the plate and place it on the plate": {
+    "train": [
+      "pick up the black bowl next to the plate and put it on the plate",
+      "take the black bowl next to the plate and place it on the plate",
+      "grab the black bowl next to the plate and set it on the plate",
+      "move the black bowl next to the plate onto the plate",
+      "Pick up the black bowl next to the plate and place it on the plate.",
+      "lift the black bowl next to the plate and put it on the plate",
+      "put the black bowl next to the plate on the plate",
+      "pick the black bowl next to the plate up and place it on the plate",
+      "transfer the black bowl next to the plate to the plate",
+      "place the black bowl that is next to the plate on the plate",
+      "the black bowl next to the plate goes on the plate",
+      "get the black bowl next to the plate and put it onto the plate"
+    ],
+    "heldout": [
+      "could you put the black bowl next to the plate on the plate?",
+      "I need the black bowl next to the plate placed on the plate",
+      "set the bowl beside the plate down on the plate",
+      "bring the black bowl next to the plate over to the plate"
+    ]
+  },
+  "pick up the black bowl next to the ramekin and place it on the plate": {
+    "train": [
+      "pick up the black bowl next to the ramekin and put it on the plate",
+      "take the black bowl next to the ramekin and place it on the plate",
+      "grab the black bowl next to the ramekin and set it on the plate",
+      "move the black bowl next to the ramekin onto the plate",
+      "Pick up the black bowl next to the ramekin and place it on the plate.",
+      "lift the black bowl next to the ramekin and put it on the plate",
+      "put the black bowl next to the ramekin on the plate",
+      "pick the black bowl next to the ramekin up and place it on the plate",
+      "transfer the black bowl next to the ramekin to the plate",
+      "place the black bowl that is next to the ramekin on the plate",
+      "the black bowl next to the ramekin goes on the plate",
+      "get the black bowl next to the ramekin and put it onto the plate"
+    ],
+    "heldout": [
+      "could you put the black bowl next to the ramekin on the plate?",
+      "I need the black bowl next to the ramekin placed on the plate",
+      "set the bowl beside the ramekin down on the plate",
+      "bring the black bowl next to the ramekin over to the plate"
+    ]
+  },
+  "pick up the black bowl from table center and place it on the plate": {
+    "train": [
+      "pick up the black bowl from the table center and put it on the plate",
+      "take the black bowl in the center of the table and place it on the plate",
+      "grab the black bowl in the center of the table and set it on the plate",
+      "move the black bowl in the center of the table onto the plate",
+      "Pick up the black bowl in the center of the table and place it on the plate.",
+      "lift the black bowl in the center of the table and put it on the plate",
+      "put the black bowl in the center of the table on the plate",
+      "pick the black bowl in the center of the table up and place it on the plate",
+      "transfer the black bowl in the center of the table to the plate",
+      "place the black bowl that is in the center of the table on the plate",
+      "the black bowl in the center of the table goes on the plate",
+      "get the black bowl in the center of the table and put it onto the plate"
+    ],
+    "heldout": [
+      "could you put the black bowl in the center of the table on the plate?",
+      "I need the black bowl in the center of the table placed on the plate",
+      "set the bowl at the middle of the table down on the plate",
+      "bring the black bowl in the center of the table over to the plate"
+    ]
+  },
+  "pick up the black bowl on the wooden cabinet and place it on the plate": {
+    "train": [
+      "pick up the black bowl on the wooden cabinet and put it on the plate",
+      "take the black bowl on the wooden cabinet and place it on the plate",
+      "grab the black bowl on the wooden cabinet and set it on the plate",
+      "move the black bowl on the wooden cabinet onto the plate",
+      "Pick up the black bowl on the wooden cabinet and place it on the plate.",
+      "lift the black bowl on the wooden cabinet and put it on the plate",
+      "put the black bowl on the wooden cabinet on the plate",
+      "pick the black bowl on the wooden cabinet up and place it on the plate",
+      "transfer the black bowl on the wooden cabinet to the plate",
+      "place the black bowl that is on the wooden cabinet on the plate",
+      "the black bowl on the wooden cabinet goes on the plate",
+      "get the black bowl on the wooden cabinet and put it onto the plate"
+    ],
+    "heldout": [
+      "could you put the black bowl on the wooden cabinet on the plate?",
+      "I need the black bowl on the wooden cabinet placed on the plate",
+      "set the bowl on top of the wooden cabinet down on the plate",
+      "bring the black bowl on the wooden cabinet over to the plate"
+    ]
+  }
+}
