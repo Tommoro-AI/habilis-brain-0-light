@@ -46,8 +46,9 @@ No pretrained weights are stored in this repository. The vision backbone
 encoder (`ibm-granite/granite-embedding-30m-english`) are loaded from the local Hugging Face
 cache, and downloaded from the Hub on first use if they are not there.
 
-DINOv3 is released under the [DINOv3 License](https://ai.meta.com/resources/models-and-libraries/dinov3-license/)
-and is gated on the Hub. Before the first run, accept the license on the
+Built with DINOv3. DINOv3 is released under the [DINOv3 License](https://ai.meta.com/resources/models-and-libraries/dinov3-license/),
+which also applies to checkpoints trained with this code because they contain the backbone
+weights (see [NOTICE](NOTICE)). The model is gated on the Hub. Before the first run, accept the license on the
 [model page](https://huggingface.co/facebook/dinov3-vits16-pretrain-lvd1689m) and log in:
 
 ```bash
