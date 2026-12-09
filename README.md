@@ -31,7 +31,7 @@ The full design is described in [docs/architecture.md](docs/architecture.md).
 Python 3.12 and a CUDA GPU are recommended.
 
 ```bash
-git clone <this repository>
+git clone https://github.com/Tommoro-AI/habilis-brain-0-light.git
 cd habilis-brain-0-light
 uv venv --python 3.12 && source .venv/bin/activate
 uv pip install -e .            # add ".[wandb]" for Weights & Biases logging
